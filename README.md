@@ -107,6 +107,7 @@
 - [ClarityGPT Prompt](https://claritygpt.com/) - Writing smart contracts with a chat bot.
 - [Hiro Platform](https://platform.hiro.so/) - In-browser IDE.
 - [secondlayer](https://github.com/ryanwaits/secondlayer) - TypeScript code generation for Clarity contracts with React hooks and testing utilities. Inspired by Clarigen.
+- [stxscript](https://github.com/cryptuon/stxscript) - A transpiler that compiles StxScript (TypeScript-like syntax) to Clarity, making Stacks smart contract development easy.
 
 ### Example Contracts
 
